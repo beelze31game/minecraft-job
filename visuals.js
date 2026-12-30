@@ -1,15 +1,53 @@
-/* Original illustrations made for this guide. No game textures or extracted sprites. */
-const tradeVisuals = {
- 'Arbalète':'crossbow','Arbalète enchantée':'crossbow','Arc':'bow','Arc enchanté':'bow','Argiles':'clay','Armure de cheval en cuir':'saddle','Baies sucrées':'berries','Bannière':'banner','Bateau (selon biome)':'boat','Betteraves':'beet','Bibliothèque':'bookshelf','Bloc ou pilier de quartz':'quartz','Blocs d’algues séchées':'kelp','Blés':'wheat',
- 'Bottes en cuir':'leather_boots','Bottes en diamant enchantées':'diamond_boots','Bottes en fer':'iron_boots','Bottes en mailles':'chain_boots','Bouclier':'shield','Boussole':'compass','Briques':'brick','Bâtons':'stick','Bœufs crus':'meat','Cadre':'frame','Canne à pêche enchantée':'fishing_rod','Carapaces de tortue (scutelles)':'leaf','Carottes':'carrot','Carottes dorées':'golden_carrot',
- 'Carte d’exploration des bois':'map','Carte d’exploration océanique':'map','Carte vierge':'map','Casque en cuir':'leather_helmet','Casque en diamant enchanté':'diamond_helmet','Casque en fer':'iron_helmet','Casque en mailles':'chain_helmet','Chairs putréfiées':'meat','Charbons':'coal','Cisailles':'shears','Citrouilles':'pumpkin','Cloche':'bell','Cookies':'cookie','Crochets':'hook','Cuirs':'leather',
- 'Diamant':'diamond','Feu de camp':'campfire','Ficelles':'string','Fiole d’expérience':'xp_bottle','Fioles':'bottle','Flèches':'arrow','Flèches à effet':'arrow','Granites, diorites ou andésites':'stone','Graviers':'cobblestone','Gâteau':'cake','Hache en diamant enchantée':'diamond_axe','Hache en fer':'axe','Hache en fer enchantée':'axe','Houe en diamant':'diamond_hoe',
- 'Jambières en diamant enchantées':'diamond_legs','Jambières en fer':'iron_legs','Jambières en mailles':'chain_legs','Laine':'wool','Laines (blanche, noire, grise ou marron)':'wool','Lanterne':'lantern','Lapins crus':'meat','Lapis-lazuli':'lapis','Lingots de fer':'iron','Lingots d’or':'gold','Lit':'bed','Livre':'book','Livre enchanté':'enchanted_book','Livre et plume':'book','Livres':'book','Montre':'clock',
- 'Morues crues':'fish','Morues cuites':'fish','Motif de bannière globe':'banner','Moutons crus':'meat','Outil en pierre (hache, pelle, pioche ou houe)':'pickaxe','Pains':'bread','Pantalon en cuir':'leather_legs','Papier':'paper','Papiers':'paper','Pastèques':'melon','Pattes de lapin':'rabbit_hide','Peaux de lapin':'rabbit_hide','Pelle en diamant enchantée':'diamond_shovel','Pelle en fer enchantée':'shovel',
- 'Perle de l’Ender':'pearl','Pierre lumineuse':'glowstone','Pierres sculptées':'smooth_stone','Pioche en diamant enchantée':'diamond_pickaxe','Pioche en fer enchantée':'pickaxe','Plastron en diamant enchanté':'diamond_chest','Plastron en fer':'iron_chest','Plastron en mailles':'chain_chest','Plumes':'feather','Poches d’encre':'ink','Poissons tropicaux':'tropical_fish','Poissons-globes':'fish',
- 'Pommes':'apple','Pommes de terre':'potato','Porcs crus':'meat','Porcs cuits':'cooked_meat','Poudres de redstone':'redstone','Poulets crus':'meat','Poulets cuits':'cooked_meat','Quartz du Nether':'quartz','Ragoût de lapin':'stew','Ragoûts suspects':'stew','Roches':'stone','Roches polies ou spéléothèmes':'smooth_stone','Saumons crus':'salmon','Saumons cuits':'salmon','Scutelles':'leaf',
- 'Seau de lave':'lava_bucket','Seau de morue':'fish_bucket','Selle':'saddle','Silex':'flint','Tableaux':'frame','Tapis':'carpet','Tartes à la citrouille':'cake','Teintures (selon couleur)':'dye','Terre cuite colorée ou émaillée':'terracotta','Tranches de pastèque scintillante':'melon','Tunique en cuir':'leather_chest','Verres':'glass','Verrues du Nether':'wart','Vitres':'glass',
- 'Émeraude':'emerald','Émeraudes':'emerald','Épée en diamant enchantée':'diamond_sword','Épée en fer enchantée':'sword','Étiquette':'tag'
+/* Original Minecraft image files supplied by the site owner, preserved without editing. */
+const imageAssets={
+  "lectern": "assets/icons/lectern.png",
+  "composter": "assets/icons/composter.png",
+  "blast_furnace": "assets/icons/blast_furnace.png",
+  "grindstone": "assets/icons/grindstone.webp",
+  "smithing_table": "assets/icons/smithing_table.png",
+  "smoker": "assets/icons/smoker.webp",
+  "barrel": "assets/icons/barrel.png",
+  "cartography_table": "assets/icons/cartography_table.png",
+  "brewing_stand": "assets/icons/brewing_stand.png",
+  "cauldron": "assets/icons/cauldron.png",
+  "fletching_table": "assets/icons/fletching_table.png",
+  "stonecutter": "assets/icons/stonecutter.webp",
+  "loom": "assets/icons/loom.png",
+  "bookshelf": "assets/icons/bookshelf.png",
+  "slab": "assets/icons/slab.png",
+  "planks": "assets/icons/planks.webp",
+  "book": "assets/icons/book.webp",
+  "paper": "assets/icons/paper.webp",
+  "stick": "assets/icons/stick.png",
+  "furnace": "assets/icons/furnace.png",
+  "stone_slab": "assets/icons/stone_slab.png",
+  "stone": "assets/icons/stone.png",
+  "smooth_stone": "assets/icons/smooth_stone.webp",
+  "iron": "assets/icons/iron.png",
+  "log": "assets/icons/log.png",
+  "sugar_cane": "assets/icons/sugar_cane.png",
+  "leather": "assets/icons/leather.webp",
+  "rabbit_hide": "assets/icons/rabbit_hide.webp",
+  "raw_iron": "assets/icons/raw_iron.webp",
+  "cobblestone": "assets/icons/cobblestone.png",
+  "blaze_rod": "assets/icons/blaze_rod.webp",
+  "flint": "assets/icons/flint.webp",
+  "string": "assets/icons/string.webp",
+  "leather_alt": "assets/icons/leather.webp"
+};
+const tradeVisuals={
+  "Bibliothèque": "bookshelf",
+  "Bâtons": "stick",
+  "Cuirs": "leather",
+  "Ficelles": "string",
+  "Lingots de fer": "iron",
+  "Livre": "book",
+  "Livres": "book",
+  "Papier": "paper",
+  "Papiers": "paper",
+  "Peaux de lapin": "rabbit_hide",
+  "Roches": "stone",
+  "Silex": "flint"
 };
 const tradeTerm=s=>s.replace(/^\d+(?:–\d+)? +/,'');
-const tradeVisualId=s=>tradeVisuals[tradeTerm(s)]||'generic';
+const tradeVisualId=s=>tradeVisuals[tradeTerm(s)]||null;

@@ -31,7 +31,7 @@
 @media(min-width:741px){.hero h1{overflow-wrap:anywhere}.hero-content{max-width:70%}.nav-btn{overflow-wrap:anywhere}}
 @media(max-width:740px){.sidebar{flex-wrap:wrap;gap:8px}.sidebar nav{flex:1 1 100%;width:100%;margin:0;justify-content:space-between;overflow:auto}.nav-btn{flex:0 0 auto;white-space:nowrap;font-size:12px}.brand{margin-inline-end:auto}.sidebar .brand small{display:none}.language{min-width:104px;max-width:135px}.language select{font-size:13px}.breadcrumb strong{max-width:46vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.topbar{padding:0 14px}.hero h1{overflow-wrap:anywhere}[dir=rtl] .sidebar{inset:0 0 auto 0;border-left:0}[dir=rtl] .hero-art{left:-12%;right:auto}html{scroll-padding-top:126px}}
 
-/* V2.1 — locally bundled, original workshop pixel illustrations. */
+/* V2.2 — locally bundled authentic images supplied by the owner. */
 .item-icon{position:relative;flex-shrink:0;min-width:0;width:34px;height:34px}
 .item-icon img,.portrait img{display:block;width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
 .card-visual{display:flex;align-items:center;gap:7px;min-height:56px;max-width:100%}
@@ -59,3 +59,10 @@
 #tradeTitle .portrait{width:45px;height:45px;flex-shrink:0;display:inline-flex}
 table{min-width:540px}
 @media(max-width:390px){.jobcard .item-icon{width:46px;height:46px}.card-visual{gap:4px;min-height:48px}.jobcard .portrait{width:25px;height:25px}.jobselect{padding:10px;min-height:123px}.slots{grid-template-columns:repeat(3,42px)}.slots.smelt{grid-template-columns:42px}.slot{width:42px;height:42px}.slot .item-icon{width:34px;height:34px}.output{width:55px;height:55px}.output .item-icon{width:45px;height:45px}}
+
+/* Authentic user-supplied block renders: do not crop or stretch. */
+.jobcard .item-icon img,.title-row .item-icon img,.slot .item-icon img,.output .item-icon img{object-fit:contain;image-rendering:auto}
+#tradeTitle>.item-icon{width:45px;height:45px}
+.jobcard .item-icon{width:59px;height:59px;padding:4px}
+.card-visual{min-height:59px}
+@media(max-width:390px){.jobcard .item-icon{width:49px;height:49px}.card-visual{min-height:49px}}
