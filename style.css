@@ -30,3 +30,32 @@
 [dir=rtl] .toast{right:auto;left:25px}
 @media(min-width:741px){.hero h1{overflow-wrap:anywhere}.hero-content{max-width:70%}.nav-btn{overflow-wrap:anywhere}}
 @media(max-width:740px){.sidebar{flex-wrap:wrap;gap:8px}.sidebar nav{flex:1 1 100%;width:100%;margin:0;justify-content:space-between;overflow:auto}.nav-btn{flex:0 0 auto;white-space:nowrap;font-size:12px}.brand{margin-inline-end:auto}.sidebar .brand small{display:none}.language{min-width:104px;max-width:135px}.language select{font-size:13px}.breadcrumb strong{max-width:46vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.topbar{padding:0 14px}.hero h1{overflow-wrap:anywhere}[dir=rtl] .sidebar{inset:0 0 auto 0;border-left:0}[dir=rtl] .hero-art{left:-12%;right:auto}html{scroll-padding-top:126px}}
+
+/* V2.1 — locally bundled, original workshop pixel illustrations. */
+.item-icon{position:relative;flex-shrink:0;min-width:0;width:34px;height:34px}
+.item-icon img,.portrait img{display:block;width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
+.card-visual{display:flex;align-items:center;gap:7px;min-height:56px;max-width:100%}
+.jobcard .item-icon{width:53px;height:53px;margin:0;padding:3px;background:var(--bg);border-color:var(--line)}
+.jobcard.selected .item-icon{border-color:var(--accent-strong)}
+.jobcard .portrait{width:28px;height:28px;display:inline-flex;flex-shrink:0}
+.jobselect{min-height:136px;padding:13px 12px;gap:5px}
+.jobselect strong{margin-top:3px}
+.title-row>.item-icon{width:67px;height:67px;padding:4px;background:var(--bg)}
+.slots{grid-template-columns:repeat(3,53px);gap:5px}
+.slots.smelt{grid-template-columns:53px}
+.slot{width:53px;height:53px;border:1px solid var(--line);background:var(--surface2);box-shadow:inset 0 1px 5px #00000014;overflow:hidden;padding:3px}
+.slot .item-icon{width:43px;height:43px}
+.slot:hover:not(:disabled){background:var(--accentbg)}
+.output{width:67px;height:67px;padding:4px}
+.output .item-icon{width:52px;height:52px}
+.output sup{background:var(--surface);padding:0 3px;border-radius:4px;line-height:1.3}
+.ingredient .item-icon,.resource-row .item-icon,.plan-line .item-icon{width:31px;height:31px}
+.trade-tab .item-icon{width:27px;height:27px}
+.trade-item,.trade-profession{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
+.trade-item .item-icon{width:31px;height:31px}
+.trade-profession .item-icon{width:26px;height:26px}
+.trade-plus{display:inline-block;padding-inline:5px;color:var(--dim);font-weight:600}
+#tradeTitle{display:flex;align-items:center;gap:10px}
+#tradeTitle .portrait{width:45px;height:45px;flex-shrink:0;display:inline-flex}
+table{min-width:540px}
+@media(max-width:390px){.jobcard .item-icon{width:46px;height:46px}.card-visual{gap:4px;min-height:48px}.jobcard .portrait{width:25px;height:25px}.jobselect{padding:10px;min-height:123px}.slots{grid-template-columns:repeat(3,42px)}.slots.smelt{grid-template-columns:42px}.slot{width:42px;height:42px}.slot .item-icon{width:34px;height:34px}.output{width:55px;height:55px}.output .item-icon{width:45px;height:45px}}

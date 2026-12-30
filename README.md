@@ -1,10 +1,10 @@
-# 🟩 Minecraft Job — V2
+# 🟩 Minecraft Job — V2.1
 
 **Le guide interactif des métiers des villageois, du craft et des échanges pour Minecraft Java Edition.**
 
 [![Jouer avec Minecraft Job](https://img.shields.io/badge/Ouvrir-Minecraft%20Job-66cf83?style=for-the-badge)](https://beelze31game.github.io/minecraft-job/)
 ![Minecraft Java](https://img.shields.io/badge/Minecraft-Java%201.21-427a45)
-![Version](https://img.shields.io/badge/Version-V2-2c8656)
+![Version](https://img.shields.io/badge/Version-V2.1-2c8656)
 ![Langues](https://img.shields.io/badge/Langues-7-306ea9)
 
 🌐 **Site officiel du projet :** [beelze31game.github.io/minecraft-job](https://beelze31game.github.io/minecraft-job/)
@@ -37,6 +37,16 @@ Le projet est un site statique, gratuit à consulter, sans compte utilisateur ni
 | Thèmes graphiques | 2 |
 
 Les données de commerce sont des références indicatives issues du projet initial, pour Java Edition 1.21, sans rééquilibrage expérimental des échanges.
+
+## 🎨 Nouveautés de la V2.1
+
+- Pictogrammes pixel art originaux pour les 34 éléments de fabrication et les objets du catalogue.
+- Illustrations locales pour les livres enchantés et les catégories d'équipement, de nourriture et de ressources.
+- 13 portraits d'artisans originaux (illustrations de métier, pas les modèles de villageois du jeu).
+- Grille de fabrication actualisée avec des illustrations plus grandes et un rendu pixelisé.
+- Les fonctionnalités, données, langues et sauvegardes de la V2 sont conservées.
+
+Les illustrations sont des créations originales destinées à ce guide. Elles ne sont pas des textures, modèles, captures d'écran ou sprites officiels de Minecraft. Certains objets d'une même catégorie partagent une illustration. Les images sont dans `assets/icons/` et `assets/portraits/`. Toute illustration autorisée peut être remplacée ultérieurement en conservant son nom de fichier PNG.
 
 ## 🚀 Fonctionnalités
 
@@ -162,7 +172,7 @@ Cette fonctionnalité évite de calculer séparément les ressources de chaque p
 
 ### 8. 🌗 Thèmes clair et sombre
 
-Minecraft Job V2 utilise une interface moderne adaptée au thème gaming :
+Minecraft Job V2.1 utilise une interface moderne adaptée au thème gaming :
 
 - Mode sombre anthracite avec accents émeraude.
 - Mode clair alternatif.
@@ -314,6 +324,10 @@ minecraft-job/
 ├── app.js           # Interactions, recherches, calculs et stockage local
 ├── data.js          # Recettes, métiers, offres et enchantements
 ├── i18n.js          # Traductions et glossaires multilingues
+├── visuals.js       # Association des pictogrammes aux objets échangés
+├── assets/          # Illustrations PNG locales
+│   ├── icons/
+│   └── portraits/
 ├── icon.svg         # Icône du site
 ├── .nojekyll        # Publication statique sur GitHub Pages
 └── README.md        # Documentation du projet
